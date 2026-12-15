@@ -1,0 +1,397 @@
+{
+ "_about": "Fixed (Exclusive) Keys the formation run puts on each doll: up to 3, first ones first. Top-level entries are boss-fight picks; '_general' holds overrides used when a formation's content mode is 'General Content'. The example Corrosion team follows the 'Recommended' Fixed Keys in the community GFL2 EN Gunsmoke Frontline Doll Info sheet, plus Lind's Radio Invitation (lowers every enemy's defense by 15% while the Doll it selects sits out; Basti's Pain Dependence cleanses that lock-out right away, so she still fights).",
+ "_general": {
+  "Agent": [
+   "Attendant's Unity",
+   "Stern Hospitality",
+   "Maid's Deterrence"
+  ],
+  "Asteria": [
+   "Invisible Protector",
+   "Goliath Domain",
+   "Promise To Return"
+  ],
+  "Klukai": [
+   "One Fell Swoop",
+   "Strong Support",
+   "Moment of Doom"
+  ],
+  "Koleda": [
+   "Creed",
+   "That's My Name",
+   "Do or Die"
+  ],
+  "Lind": [
+   "Night Owl's Keenness",
+   "Dessert Therapy",
+   "Withdrawal Reaction"
+  ],
+  "Makiatto": [
+   "Additional Intelligence",
+   "Iced with Milk Foam",
+   "Absolute Concentration"
+  ],
+  "OTs-14": [
+   "Plunderer's Pace",
+   "Perfect Plan",
+   "Destructive Desire"
+  ],
+  "Qiongjiu": [
+   "Targeted Training",
+   "Point of Vulnerability",
+   "Necessary Adjustments"
+  ],
+  "Vector": [
+   "Splattering Pessimism",
+   "Negative Motivation",
+   "Hospice Care"
+  ],
+  "Voymastina": [
+   "All-Range Predation",
+   "Lordslayer",
+   "Scars Are Power"
+  ]
+ },
+ "Agent": [
+  "Attendant's Unity",
+  "Elegant Shedding",
+  "Loyalty Barrier"
+ ],
+ "Alva": [
+  "Logistics Specialist",
+  "Late Bloomer",
+  "Bonechill"
+ ],
+ "Andoris": [
+  "Careful Listening",
+  "Shared Intelligence",
+  "Advanced Scouting"
+ ],
+ "Asteria": [
+  "Invisible Protector",
+  "Goliath Domain",
+  "Seeker's Path"
+ ],
+ "Balthilde": [
+  "Cannot Spit It Out",
+  "Impatient",
+  "Mechanical Control"
+ ],
+ "Basti": [
+  "Street Art",
+  "Pain Dependence",
+  "Wild Smear"
+ ],
+ "Belka": [
+  "Atmosphere Booster",
+  "Raised Tail",
+  "Deciding Motive"
+ ],
+ "Cecilia": [
+  "Emotional Stability",
+  "Fatal Insight",
+  "Self-Motivation"
+ ],
+ "Centaureissi": [
+  "Thorough Preparation",
+  "Lucky Menu"
+ ],
+ "Cheeta": [
+  "Legitimate Research Expenses",
+  "Super Useful Invention",
+  "Goldfinger"
+ ],
+ "Cheyanne": [
+  "Psychological Resilience",
+  "Total Focus",
+  "Social Maladjustment"
+ ],
+ "Colphne": [
+  "Doctor's Orders",
+  "Quick Surgery",
+  "Emergency Express"
+ ],
+ "Colphne: Doppelgänger": [
+  "Surgery Rehearsal",
+  "Pathological Acceleration",
+  "Targeted Locator"
+ ],
+ "Daiyan": [
+  "Echoing Melody",
+  "Unfulfilled Dreams",
+  "Serene Serenade"
+ ],
+ "Destroyer": [
+  "Demolition Expert",
+  "Indiscriminate Attack",
+  "Sangvis Ferri's Hellhound"
+ ],
+ "Dushevnaya": [
+  "Adventurer's Will",
+  "Lance of Longinus",
+  "Magical Support"
+ ],
+ "Eagletta": [
+  "Wings Against the Wind",
+  "Lord of the Sky",
+  "Ruler of the Firmament"
+ ],
+ "Faelynn": [
+  "Dango Finisher",
+  "Predator's Footwork",
+  "Scenting"
+ ],
+ "Faye": [
+  "All-In Slash",
+  "Rescue Response Supplies",
+  "Emergency Plans"
+ ],
+ "Florence": [
+  "Fatal thrill",
+  "Sensitivity Boost",
+  "Riposte's Reward"
+ ],
+ "Groza": [
+  "Multidimensional Assessment",
+  "Firepower Superiority",
+  "Principles of Evasion"
+ ],
+ "Harpsy": [
+  "Ally’s Power",
+  "Courage Unleashed"
+ ],
+ "Helen": [
+  "The Two-Headed Spy",
+  "Frostbite Bloom"
+ ],
+ "Igla": [
+  "Morning Greeting",
+  "Attendant Butler",
+  "Elegant Interlude"
+ ],
+ "Jiangyu": [
+  "Intercepting Fist",
+  "Calm Focus",
+  "Opening Move"
+ ],
+ "Klukai": [
+  "Deadly Entwine",
+  "No Mercy",
+  "Limit Break"
+ ],
+ "Koleda": [
+  "Creed",
+  "Dream of Destruction",
+  "That's My Name"
+ ],
+ "Krolik": [
+  "Fierce Predator",
+  "Blazing Fury",
+  "Instinctive Pursuit"
+ ],
+ "Ksenia": [
+  "Win-Win Partnership",
+  "Mutual Benefit",
+  "Discount Guide"
+ ],
+ "Lainie": [
+  "Neural Bonds",
+  "OGAS' Might",
+  "Sunlight's Warmth"
+ ],
+ "Lenna": [
+  "Skillful Strategem",
+  "I Need More Power",
+  "Driving Force"
+ ],
+ "Leva": [
+  "Mature Aplomb",
+  "Fox's Smile",
+  "Always Prepared"
+ ],
+ "Lewis": [
+  "Idealistic Designer",
+  "Sunny Imagination",
+  "Guardian From The Cloud"
+ ],
+ "Lind": [
+  "Radio Invitation",
+  "Civilized Judgement",
+  "Withdrawal Reaction"
+ ],
+ "Littara": [
+  "Strategic Planning",
+  "Gaining Experience",
+  "Aggressive Attack"
+ ],
+ "Liushih": [
+  "Mutual Complementation",
+  "Distant Precision",
+  "Jumping at the Call"
+ ],
+ "Loreley": [
+  "Hidden Passion",
+  "Pain Threshold",
+  "Enchanting Dream"
+ ],
+ "Lotta": [
+  "Silent Cheer",
+  "Trembling Aim",
+  "Bold Shout"
+ ],
+ "Makiatto": [
+  "Heated Caramel",
+  "Iced with Milk Foam",
+  "Absolute Concentration"
+ ],
+ "Mechty": [
+  "Dream Fragment",
+  "Horror Movie Night",
+  "Loser's Spirit"
+ ],
+ "Mityl": [
+  "Tearjerker Performance",
+  "Hundred Round Duet",
+  "Indistinguishable"
+ ],
+ "Mosin Nagant": [
+  "Security Patrol Squad",
+  "Preprepared Defenses",
+  "Mobile Patrol"
+ ],
+ "Nagant": [
+  "Veteran's Experience",
+  "Legend of Guardians",
+  "Bullet of Justice"
+ ],
+ "Nemesis": [
+  "Potent Curse",
+  "Changing Fortune",
+  "Fated Calamity"
+ ],
+ "Nemesis: Gnosis": [
+  "Homeward Anchor",
+  "Immunosome Bloodline",
+  "Blessing of Nirvana"
+ ],
+ "Nikketa": [
+  "Righteous Doll",
+  "Messenger of Justice",
+  "Just Desserts"
+ ],
+ "OTs-14": [
+  "Single-Minded Obsession",
+  "Perfect Plan",
+  "Self-Recognition"
+ ],
+ "Papasha": [
+  "Glory With Us",
+  "Unwavering Conviction",
+  "Final Assault"
+ ],
+ "Peri": [
+  "Basis of Trade",
+  "Cool and Reliable",
+  "Social Engineering"
+ ],
+ "Peritya": [
+  "Temporary System Maintenance",
+  "Impromptu Cat and Mouse Game",
+  "Friendly Contact"
+ ],
+ "Phaetusa": [
+  "Blade of Doom",
+  "Drifter’s Resolve",
+  "Frosted Veins"
+ ],
+ "Qiongjiu": [
+  "Targeted Training",
+  "Concentration",
+  "Necessary Adjustments"
+ ],
+ "Qiuhua": [
+  "Meal Prep",
+  "Fragrant Stir-Fry",
+  "Roaring Stove"
+ ],
+ "Robella": [
+  "Guard Vent",
+  "Third-gen Neural Cloud",
+  "Extra Attention"
+ ],
+ "Sabrina": [
+  "Eating is a Blessing",
+  "Delicious Sharing",
+  "Eat Well, Sleep Well"
+ ],
+ "Sakura": [
+  "Hard Work and Guts",
+  "Jinxed by Nature",
+  "Apologize From The Heart"
+ ],
+ "Sextans": [
+  "Contractor's Bond",
+  "Withering Oath",
+  "Black Swan's Feather"
+ ],
+ "Sharkry": [
+  "Devilish Whisper",
+  "Thermal Feedback",
+  "Idol Training Day"
+ ],
+ "Soppo": [
+  "This Is My Turf",
+  "Killing Frenzy",
+  "Pack Synergy"
+ ],
+ "Springfield": [
+  "Mind Reader",
+  "Airborne Link",
+  "Intel Acquisition"
+ ],
+ "Suomi": [
+  "Unyielding Momentum",
+  "Little Guardian",
+  "Logistics Support in Progress"
+ ],
+ "Tololo": [
+  "Comet Tail Transit",
+  "Principles of Observational Astronomy",
+  "Invisible Light"
+ ],
+ "Ullrid": [
+  "Swift Action",
+  "Predation",
+  "Appropriate Caution"
+ ],
+ "Vector": [
+  "Splattering Pessimism",
+  "Negative Motivation",
+  "Proliferating Despair"
+ ],
+ "Vepley": [
+  "Safe Distance Viewing",
+  "Fortune of an Idol",
+  "Contamination Zone Tour"
+ ],
+ "Voymastina": [
+  "Solo Kill",
+  "Lordslayer",
+  "Scars Are Power"
+ ],
+ "Welrod": [
+  "Master Detective's Disposition",
+  "Whodunit Logic",
+  "Two-in-One Detective"
+ ],
+ "Yoohee": [
+  "Effort and Returns",
+  "Tempo Resonance",
+  "Exquisite Choreography"
+ ],
+ "Zhaohui": [
+  "Weakness Exposed",
+  "Detest Evil",
+  "Light of Justice"
+ ]
+}

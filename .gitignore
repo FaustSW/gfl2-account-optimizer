@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+tests/.ocr_cache.pkl
+
+# Your own data and run logs (created by the app)
+/data/*
+!/data/README.md
+/runs/
+/test-frames/
+
+# Editor and backup files
+*.bak
+*.tmp
+*.orig
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# Doll portraits are optional and not shipped
+gfl2attach/assets/dolls/*.png
+
+# Your own settings (created by the app on first start; see settings.example.ini)
+/settings.ini

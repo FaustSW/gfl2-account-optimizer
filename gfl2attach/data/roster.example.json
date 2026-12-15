@@ -1,0 +1,26 @@
+{
+ "_about": "Example roster: one Corrosion team, every doll at V0 with her signature weapon at R1 (V0R1). Copy this file to data/roster.json and edit it to match your own account. 'dolls' and 'weapons' are what you own; 'investment' is the upgrade order (only these dolls get calibration upgrades); each formation slot is [doll, weapon], and a null weapon lets the planner pick the best one you own. Slot order is the autoplay action order: Nemesis: Gnosis acts first so her Confectance Index is spent before the others attack, Basti and Lind debuff next, and OTs-14 acts before Klukai. The 6th slot is left open for an optional sustain doll.",
+ "dolls": {
+  "Nemesis: Gnosis": "V0R1",
+  "Basti": "V0R1",
+  "Lind": "V0R1",
+  "OTs-14": "V0R1",
+  "Klukai": "V0R1"
+ },
+ "planned_dolls": {},
+ "weapons": {
+  "Sybil": 1,
+  "Requiem of Doom": 1,
+  "Thorn Criterion": 1,
+  "Capitoline": 1,
+  "Skylla": 1
+ },
+ "planned_weapons": {},
+ "investment": ["OTs-14", "Klukai"],
+ "formations": [
+  {"name": "Corrosion", "rank": 1, "content": "bossing", "slots": [
+   ["Nemesis: Gnosis", "Sybil"], ["Basti", "Requiem of Doom"], ["Lind", "Thorn Criterion"],
+   ["OTs-14", "Capitoline"], ["Klukai", "Skylla"], [null, null]]}
+ ],
+ "groups": {}
+}

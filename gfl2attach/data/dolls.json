@@ -1,0 +1,2840 @@
+{
+ "dolls": {
+  "Agent": {
+   "attribute": "Heavy Ammo + Hydro",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Hydro Boost"
+    }
+   ],
+   "signature": "Ominious Key",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "MG",
+   "weapons": [
+    "Ominious Key",
+    "Toysmith",
+    "Mjölnir",
+    "Njörðr",
+    "Optical Illusion",
+    "Blackthorn"
+   ]
+  },
+  "Alva": {
+   "attribute": "Medium Ammo + Freeze",
+   "class": "Support",
+   "sets": [
+    {
+     "note": "",
+     "set": "Freeze Boost"
+    }
+   ],
+   "signature": "6P33",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "AR",
+   "weapons": [
+    "6P33",
+    "Golden Melody",
+    "Planeta",
+    "Nikonova 94"
+   ]
+  },
+  "Andoris": {
+   "attribute": "Medium Ammo + Electric",
+   "class": "Bulwark",
+   "sets": [
+    {
+     "note": "Damage",
+     "set": "Electric Boost"
+    },
+    {
+     "note": "Tank",
+     "set": "Allay Support"
+    }
+   ],
+   "signature": "Aglaea",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "Damage: ATK% > ATK > CRIT% > CRIT DMG% Tank: HP% > DEF% > HP > DEF",
+   "weapon_type": "AR",
+   "weapons": [
+    "Aglaea",
+    "G36K-KSK"
+   ]
+  },
+  "Asteria": {
+   "attribute": "Medium Ammo",
+   "class": "Support",
+   "sets": [
+    {
+     "note": "",
+     "set": "Close Assault"
+    }
+   ],
+   "signature": "Compass of Repentance",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "AR",
+   "weapons": [
+    "Compass of Repentance",
+    "6P71",
+    "Planeta",
+    "Golden Melody",
+    "ST AR-15"
+   ]
+  },
+  "Balthilde": {
+   "attribute": "Heavy Ammo",
+   "class": "Support",
+   "sets": [
+    {
+     "note": "",
+     "set": "Physical Boost"
+    }
+   ],
+   "signature": "Njörðr",
+   "stats": [
+    "Defense Boost",
+    "Defense",
+    "Attack Boost",
+    "Attack"
+   ],
+   "stats_text": "DEF% > DEF > ATK% > ATK",
+   "weapon_type": "MG",
+   "weapons": [
+    "Njörðr",
+    "Mjölnir",
+    "Optical Illusion",
+    "Lahti-Saloranta M/26"
+   ]
+  },
+  "Basti": {
+   "attribute": "Light Ammo + Corrosion",
+   "class": "Support",
+   "sets": [
+    {
+     "note": "",
+     "set": "Corrosion Boost"
+    }
+   ],
+   "signature": "Requiem of Doom",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "HG",
+   "weapons": [
+    "Requiem of Doom",
+    "Hestia",
+    "Papa-Figo",
+    "Mark 23 Pistol",
+    "Nagant M1895"
+   ]
+  },
+  "Belka": {
+   "attribute": "Medium Ammo + Electric",
+   "class": "Vanguard",
+   "sets": [
+    {
+     "note": "",
+     "set": "Electric Boost"
+    }
+   ],
+   "signature": "Sylvan Elf",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "AR",
+   "weapons": [
+    "Sylvan Elf",
+    "Leaping Tiger",
+    "Golden Melody",
+    "Planeta",
+    "Sturmgewhr 28"
+   ]
+  },
+  "Cecilia": {
+   "attribute": "Medium Ammo + Burn",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Burn Boost"
+    }
+   ],
+   "signature": "Snotra",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "AR",
+   "weapons": [
+    "Snotra",
+    "Capitoline",
+    "Planeta",
+    "Golden Melody",
+    "G36-Compact"
+   ]
+  },
+  "Centaureissi": {
+   "attribute": "Medium Ammo + Burn",
+   "class": "Support",
+   "sets": [
+    {
+     "note": "Healer",
+     "set": "Emergency Repair"
+    },
+    {
+     "note": "DPS",
+     "set": "Phase Strike"
+    }
+   ],
+   "signature": "Maid's Rules",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Health Boost",
+    "Defense Boost"
+   ],
+   "stats_text": "ATK% > ATK > HP% > DEF%",
+   "weapon_type": "AR",
+   "weapons": [
+    "Capitoline",
+    "Chernobog",
+    "Skylla",
+    "Planeta",
+    "Golden Melody",
+    "Sturmgewehr G36"
+   ]
+  },
+  "Cheeta": {
+   "attribute": "Light Ammo + Burn",
+   "class": "Support",
+   "sets": [
+    {
+     "note": "DPS oriented",
+     "set": "Phase Strike"
+    },
+    {
+     "note": "Healer oriented",
+     "set": "Emergency Repair"
+    }
+   ],
+   "signature": null,
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Health Boost",
+    "Defense Boost"
+   ],
+   "stats_text": "ATK% > ATK > HP% > DEF%",
+   "weapon_type": "SMG",
+   "weapons": [
+    "Echoes of Sorrow",
+    "Classified Manuscript",
+    "Svarog",
+    "MP7H1"
+   ]
+  },
+  "Cheyanne": {
+   "attribute": "Heavy Ammo",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Physical Boost"
+    }
+   ],
+   "signature": "Night-Wayfaring Cardamom",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "RF",
+   "weapons": [
+    "Night-Wayfaring Cardamom",
+    "Bittersweet Caramel",
+    "Samosek",
+    "Intervention 200"
+   ]
+  },
+  "Colphne": {
+   "attribute": "Light Ammo + Hydro",
+   "class": "Support",
+   "sets": [
+    {
+     "note": "",
+     "set": "Emergency Repair"
+    }
+   ],
+   "signature": null,
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Health Boost",
+    "Defense Boost"
+   ],
+   "stats_text": "ATK% > ATK > HP% > DEF%",
+   "weapon_type": "HG",
+   "weapons": [
+    "Papa-Figo",
+    "Hestia",
+    ".380 Curva",
+    "Stechkin"
+   ]
+  },
+  "Colphne: Doppelgänger": {
+   "attribute": "Light Ammo + Hydro",
+   "class": "Support",
+   "sets": [
+    {
+     "note": "",
+     "set": "Close Assault"
+    }
+   ],
+   "signature": "Aldebaran",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "HG",
+   "weapons": [
+    "Aldebaran",
+    "Argent Wing Pisty",
+    "Hestia",
+    "Stechkin"
+   ]
+  },
+  "Daiyan": {
+   "attribute": "Medium Ammo + Light Ammo",
+   "class": "Vanguard",
+   "sets": [
+    {
+     "note": "",
+     "set": "Physical Boost"
+    }
+   ],
+   "signature": "Heavy Strings",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "AR",
+   "weapons": [
+    "AK-15",
+    "Heavy Strings",
+    "Planeta",
+    "Golden Melody",
+    "Type 95"
+   ]
+  },
+  "Destroyer": {
+   "attribute": "Shotgun Ammo + Freeze",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Freeze Boost"
+    }
+   ],
+   "signature": "Gaia's End",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "SG",
+   "weapons": [
+    "Gaia's End",
+    "Expeditionary Pigeon",
+    "Mezzaluna",
+    "Heart Seeker",
+    "Iron Mane"
+   ]
+  },
+  "Dushevnaya": {
+   "attribute": "Heavy Ammo + Freeze",
+   "class": "Support",
+   "sets": [
+    {
+     "note": "For bossing",
+     "set": "Phase Strike"
+    },
+    {
+     "note": "For mobbing",
+     "set": "Freeze Boost"
+    }
+   ],
+   "signature": "Eulogistic Verse",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "RF",
+   "weapons": [
+    "Eulogistic Verse",
+    "Bittersweet Caramel",
+    "Samosek",
+    "KSVK",
+    "W 2000"
+   ]
+  },
+  "Eagletta": {
+   "attribute": "Light Ammo + Freeze",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Freeze Boost"
+    }
+   ],
+   "signature": "Argent Wing Pisty",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "HG",
+   "weapons": [
+    "Argent Wing Pisty",
+    "Hestia",
+    "Papa-Figo",
+    "Desert Eagle",
+    "Nagant M1895"
+   ]
+  },
+  "Faelynn": {
+   "attribute": "Medium Ammo + Corrosion",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Corrosion Boost"
+    }
+   ],
+   "signature": "Feral Fang",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "AR",
+   "weapons": [
+    "Capitoline",
+    "Feral Fang",
+    "Skylla",
+    "Golden Melody",
+    "Planeta",
+    "G41"
+   ]
+  },
+  "Faye": {
+   "attribute": "Light Ammo + Melee",
+   "class": "Vanguard",
+   "sets": [
+    {
+     "note": "",
+     "set": "Physical Boost"
+    }
+   ],
+   "signature": "Hestia",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "HG",
+   "weapons": [
+    "Hestia",
+    "Papa-Figo",
+    "CZ75"
+   ]
+  },
+  "Florence": {
+   "attribute": "Light Ammo + Hydro",
+   "class": "Support",
+   "sets": [
+    {
+     "note": "",
+     "set": "Summon Boost"
+    }
+   ],
+   "signature": "Iaso",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "HG",
+   "weapons": [
+    "Iaso",
+    "Hestia",
+    "Papa-Figo",
+    "Pistolet 15"
+   ]
+  },
+  "Groza": {
+   "attribute": "Medium Ammo",
+   "class": "Bulwark",
+   "sets": [
+    {
+     "note": "",
+     "set": "Allay Support"
+    }
+   ],
+   "signature": null,
+   "stats": [
+    "Attack Boost",
+    "Health Boost",
+    "Defense Boost",
+    "Attack"
+   ],
+   "stats_text": "ATK% > HP% > DEF% > ATK",
+   "weapon_type": "AR",
+   "weapons": [
+    "Guerno",
+    "Golden Melody",
+    "OTs-14"
+   ]
+  },
+  "Harpsy": {
+   "attribute": "Light Ammo + Corrosion",
+   "class": "Vanguard",
+   "sets": [
+    {
+     "note": "",
+     "set": "Corrosion Boost"
+    }
+   ],
+   "signature": "Antinomy",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "SMG",
+   "weapons": [
+    "Svarog",
+    "Antinomy",
+    "Löwenjunges",
+    "TMP"
+   ]
+  },
+  "Helen": {
+   "attribute": "Shotgun Ammo + Freeze",
+   "class": "Bulwark",
+   "sets": [
+    {
+     "note": "",
+     "set": "Freeze Boost"
+    }
+   ],
+   "signature": "Silent Aegis",
+   "stats": [
+    "Critical Damage",
+    "Attack Boost",
+    "Defense Boost",
+    "Attack"
+   ],
+   "stats_text": "CRIT DMG% > ATK% > DEF % > ATK",
+   "weapon_type": "SG",
+   "weapons": [
+    "Silent Aegis",
+    "Expeditionary Pigeon",
+    "Mezzaluna",
+    "Heart Seeker",
+    "12-gauge double-barrel shotgun"
+   ]
+  },
+  "Igla": {
+   "attribute": "Melee + Light Ammo",
+   "class": "Support",
+   "sets": [
+    {
+     "note": "",
+     "set": "Close Assault"
+    }
+   ],
+   "signature": "The Dying Swan",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "Blade",
+   "weapons": [
+    "The Dying Swan",
+    "Law of Causality",
+    "Crowned Jackelope",
+    "Lamento",
+    "Hare"
+   ]
+  },
+  "Jiangyu": {
+   "attribute": "Medium Ammo + Electric",
+   "class": "Support",
+   "sets": [
+    {
+     "note": "",
+     "set": "Electric Boost"
+    }
+   ],
+   "signature": null,
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "AR",
+   "weapons": [
+    "Leaping Tiger",
+    "Golden Melody",
+    "Planeta",
+    "QBZ-97"
+   ]
+  },
+  "Klukai": {
+   "attribute": "Medium Ammo + Corrosion",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Corrosion Boost"
+    }
+   ],
+   "signature": "Skylla",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "AR",
+   "weapons": [
+    "Skylla",
+    "Planeta",
+    "Golden Melody",
+    "416"
+   ]
+  },
+  "Koleda": {
+   "attribute": "Medium Ammo + Hydro",
+   "class": "Vanguard",
+   "sets": [
+    {
+     "note": "",
+     "set": "Summon Boost"
+    }
+   ],
+   "signature": "Chernobog",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "AR",
+   "weapons": [
+    "Chernobog",
+    "Capitoline",
+    "Planeta",
+    "Golden Melody",
+    "AK12"
+   ]
+  },
+  "Krolik": {
+   "attribute": "Melee + Burn",
+   "class": "Vanguard",
+   "sets": [
+    {
+     "note": "",
+     "set": "Close Assault"
+    }
+   ],
+   "signature": null,
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "Blade",
+   "weapons": [
+    "Crowned Jackelope",
+    "Rectrix",
+    "Hare",
+    "Pluma Edge"
+   ]
+  },
+  "Ksenia": {
+   "attribute": "Light Ammo + Burn",
+   "class": "Support",
+   "sets": [
+    {
+     "note": "",
+     "set": "Emergency Repair"
+    }
+   ],
+   "signature": null,
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Health Boost",
+    "Defense Boost"
+   ],
+   "stats_text": "ATK% > ATK > HP% > DEF%",
+   "weapon_type": "HG",
+   "weapons": [
+    "Stechkin",
+    "Papa-Figo",
+    "Hestia",
+    ".380 Curva",
+    "Nagant M1895"
+   ]
+  },
+  "Lainie": {
+   "attribute": "Light Ammo",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Physical Boost"
+    }
+   ],
+   "signature": "Perihelion",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage",
+    "Health Boost"
+   ],
+   "stats_text": "V0-V2: ATK%/ATK/CRIT/CDMG% (Muzzle), 2 pieces ATK%/ATK/HP% and 1 piece ATK%/ATK/CRIT V3+: ATK%/ATK/CRIT/CDMG% (Muzzle), ATK%/ATK/HP% (Others)",
+   "weapon_type": "SMG",
+   "weapons": [
+    "Perihelion",
+    "Svarog",
+    "Heckler & Koch UMP40"
+   ]
+  },
+  "Lenna": {
+   "attribute": "Light Ammo + Electric",
+   "class": "Support",
+   "sets": [
+    {
+     "note": "",
+     "set": "Phase Strike"
+    },
+    {
+     "note": "Slightly better",
+     "set": "Electric Boost"
+    }
+   ],
+   "signature": "Löwenjunges",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "SMG",
+   "weapons": [
+    "Schlitzohr",
+    "Svarog",
+    "Löwenjunges",
+    "UMP9"
+   ]
+  },
+  "Leva": {
+   "attribute": "Light Ammo + Electric",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Close Assault"
+    }
+   ],
+   "signature": "Schlitzohr",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "SMG",
+   "weapons": [
+    "Schlitzohr",
+    "Svarog",
+    "Juggernaut",
+    "UMP45"
+   ]
+  },
+  "Lewis": {
+   "attribute": "Heavy Ammo + Burn",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Burn Boost"
+    }
+   ],
+   "signature": "Toysmith",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "MG",
+   "weapons": [
+    "Toysmith",
+    "Njörðr",
+    "Mjölnir",
+    "Optical Illusion",
+    "Lewis gun"
+   ]
+  },
+  "Lind": {
+   "attribute": "Shotgun Ammo + Corrosion",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Corrosion Boost"
+    }
+   ],
+   "signature": "Thorn Criterion",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "SG",
+   "weapons": [
+    "Thorn Criterion",
+    "Expeditionary Pigeon",
+    "Mezzaluna",
+    "Heart Seeker",
+    "Auto-12"
+   ]
+  },
+  "Littara": {
+   "attribute": "Heavy Ammo",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Physical Boost"
+    }
+   ],
+   "signature": null,
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "MG",
+   "weapons": [
+    "Optical Illusion",
+    "Mjölnir",
+    "Pecheneg-SP",
+    "Model ARM"
+   ]
+  },
+  "Liushih": {
+   "attribute": "Heavy Ammo + Hydro",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Summon Boost"
+    }
+   ],
+   "signature": "Shadow Runner",
+   "stats": [
+    "Attack",
+    "Health Boost",
+    "Health",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "600 ATK > HP% > HP > CRIT% > CRIT DMG%",
+   "weapon_type": "RF",
+   "weapons": [
+    "Shadow Runner",
+    "General Liu Rifle",
+    "Bittersweet Caramel",
+    "Samosek"
+   ]
+  },
+  "Loreley": {
+   "attribute": "Heavy Ammo + Burn",
+   "class": "Support",
+   "sets": [
+    {
+     "note": "",
+     "set": "Burn Boost"
+    }
+   ],
+   "signature": "Nighttide Nocturne",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "RF",
+   "weapons": [
+    "Nighttide Nocturne",
+    "Bittersweet Caramel",
+    "Samosek"
+   ]
+  },
+  "Lotta": {
+   "attribute": "Shotgun Ammo + Freeze",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Freeze Boost"
+    }
+   ],
+   "signature": null,
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "SG",
+   "weapons": [
+    "Heart Seeker",
+    "Expeditionary Pigeon",
+    "Mezzaluna",
+    "M1 Super 90"
+   ]
+  },
+  "Makiatto": {
+   "attribute": "Heavy Ammo + Freeze",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Freeze Boost"
+    }
+   ],
+   "signature": "Bittersweet Caramel",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "RF",
+   "weapons": [
+    "Bittersweet Caramel",
+    "Eulogistic Verse",
+    "Samosek",
+    "W 2000",
+    "Three-Line Rifle M1891"
+   ]
+  },
+  "Mechty": {
+   "attribute": "Medium Ammo + Corrosion",
+   "class": "Support",
+   "sets": [
+    {
+     "note": "",
+     "set": "Corrosion Boost"
+    }
+   ],
+   "signature": "Daydream",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "AR",
+   "weapons": [
+    "Daydream",
+    "Skylla",
+    "Guerno",
+    "Golden Melody",
+    "Planeta",
+    "G11"
+   ]
+  },
+  "Mityl": {
+   "attribute": "Light Ammo + Hydro",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Summon Boost"
+    }
+   ],
+   "signature": "Fluffy Nova",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "SMG",
+   "weapons": [
+    "Fluffy Nova",
+    "Juggernaut",
+    "Svarog",
+    "P90"
+   ]
+  },
+  "Mosin Nagant": {
+   "attribute": "Heavy Ammo + Electric",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "V3 and below",
+     "set": "Phase Strike"
+    },
+    {
+     "note": "V4 and above",
+     "set": "Electric Boost"
+    }
+   ],
+   "signature": "Samosek",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "RF",
+   "weapons": [
+    "Samosek",
+    "Arcana",
+    "Bittersweet Caramel",
+    "Three-Line Rifle M1891",
+    ".50 Nemesis"
+   ]
+  },
+  "Nagant": {
+   "attribute": "Light Ammo + Corrosion",
+   "class": "Support",
+   "sets": [
+    {
+     "note": "",
+     "set": "Phase Strike"
+    }
+   ],
+   "signature": null,
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "HG",
+   "weapons": [
+    "Hestia",
+    "Papa-Figo",
+    "Nagant M1895"
+   ]
+  },
+  "Nemesis": {
+   "attribute": "Heavy Ammo + Corrosion",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Phase Strike"
+    }
+   ],
+   "signature": null,
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "RF",
+   "weapons": [
+    "Arcana",
+    "Samosek",
+    "Bittersweet Caramel",
+    "Three-Line Rifle M1891",
+    ".50 Nemesis"
+   ]
+  },
+  "Nemesis: Gnosis": {
+   "attribute": "Heavy Ammo + Corrosion",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Corrosion Boost"
+    }
+   ],
+   "signature": "Sybil",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "RF",
+   "weapons": [
+    "Sybil",
+    "Bittersweet Caramel",
+    "Night-Wayfaring Cardamom",
+    "Samosek",
+    "Three-Line Rifle M1891"
+   ]
+  },
+  "Nikketa": {
+   "attribute": "Heavy Ammo + Hydro",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Hydro Boost"
+    }
+   ],
+   "signature": "Guardian Silverwing",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "RF",
+   "weapons": [
+    "Bittersweet Caramel",
+    "Samosek",
+    "Guardian Silverwing",
+    "VSK-94"
+   ]
+  },
+  "OTs-14": {
+   "attribute": "Medium Ammo + Resonance",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Any Phase Boost"
+    }
+   ],
+   "signature": "Capitoline",
+   "stats": [
+    "Attack Boost",
+    "Critical Damage",
+    "Attack",
+    "Crit Rate"
+   ],
+   "stats_text": "ATK% > CRIT DMG% > ATK > CRIT%",
+   "weapon_type": "AR",
+   "weapons": [
+    "Capitoline",
+    "Planeta",
+    "Golden Melody",
+    "Groza-3"
+   ]
+  },
+  "Papasha": {
+   "attribute": "Light Ammo",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Physical Boost"
+    }
+   ],
+   "signature": "Svarog",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "SMG",
+   "weapons": [
+    "Svarog",
+    "Classified Manuscript",
+    "PPSh-41"
+   ]
+  },
+  "Peri": {
+   "attribute": "Light Ammo + Burn",
+   "class": "Bulwark",
+   "sets": [
+    {
+     "note": "",
+     "set": "Burn Boost"
+    }
+   ],
+   "signature": "Amanita",
+   "stats": [
+    "Health Boost",
+    "Health",
+    "Attack Boost",
+    "Critical Damage"
+   ],
+   "stats_text": "HP% > HP > ATK% > CRIT DMG%",
+   "weapon_type": "SMG",
+   "weapons": [
+    "Amanita",
+    "Banshee's Whisper",
+    "Classified Manuscript",
+    "Svarog",
+    "MP5H1"
+   ]
+  },
+  "Peritya": {
+   "attribute": "Heavy Ammo + Corrosion",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "Without Mechty",
+     "set": "Phase Strike"
+    },
+    {
+     "note": "With Mechty",
+     "set": "Corrosion Boost"
+    }
+   ],
+   "signature": "Optical Illusion",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "MG",
+   "weapons": [
+    "Optical Illusion",
+    "Mjölnir",
+    "Pecheneg-SP",
+    "Model ARM"
+   ]
+  },
+  "Phaetusa": {
+   "attribute": "Melee + Corrosion",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Close Assault"
+    }
+   ],
+   "signature": "Law of Causality",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "Blade",
+   "weapons": [
+    "Law of Causality",
+    "Rectrix",
+    "Crowned Jackelope",
+    "Gray Thorns",
+    "Pluma Edge",
+    "Hare"
+   ]
+  },
+  "Qiongjiu": {
+   "attribute": "Medium Ammo + Burn",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "WITHOUT Expansion Key",
+     "set": "Phase Strike"
+    },
+    {
+     "note": "WITH Expansion Key",
+     "set": "Burn Boost"
+    }
+   ],
+   "signature": "Golden Melody",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "AR",
+   "weapons": [
+    "Golden Melody",
+    "Guerno",
+    "Heavy Strings",
+    "Planeta",
+    "QBZ-191"
+   ]
+  },
+  "Qiuhua": {
+   "attribute": "Shotgun Ammo + Burn",
+   "class": "Vanguard",
+   "sets": [
+    {
+     "note": "",
+     "set": "Burn Boost"
+    }
+   ],
+   "signature": "Trailblazer",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "SG",
+   "weapons": [
+    "Thorn Criterion",
+    "Trailblazer",
+    "Expeditionary Pigeon",
+    "Mezzaluna",
+    "Heart Seeker",
+    "Type 97 Shotgun"
+   ]
+  },
+  "Robella": {
+   "attribute": "Light Ammo + Freeze",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Freeze Boost"
+    }
+   ],
+   "signature": "Wanderer's Magnum",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "SMG",
+   "weapons": [
+    "Svarog",
+    "Wanderer's Magnum",
+    "Juggernaut",
+    "RO635"
+   ]
+  },
+  "Sabrina": {
+   "attribute": "Shotgun Ammo + Hydro",
+   "class": "Bulwark",
+   "sets": [
+    {
+     "note": "",
+     "set": "Phase Strike"
+    },
+    {
+     "note": "With Expansion Key",
+     "set": "Hydro Boost"
+    }
+   ],
+   "signature": "Mezzaluna",
+   "stats": [
+    "Attack Boost",
+    "Defense Boost",
+    "Health Boost",
+    "Attack"
+   ],
+   "stats_text": "ATK% > DEF% > HP% > ATK",
+   "weapon_type": "SG",
+   "weapons": [
+    "Mezzaluna",
+    "Expeditionary Pigeon",
+    "Heart Seeker",
+    "M1 Super 90"
+   ]
+  },
+  "Sakura": {
+   "attribute": "Light Ammo + Burn",
+   "class": "Vanguard",
+   "sets": [
+    {
+     "note": "",
+     "set": "Burn Boost"
+    }
+   ],
+   "signature": "Crimson Covenant",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "SMG",
+   "weapons": [
+    "Crimson Covenant",
+    "Svarog",
+    "Classified Manuscript",
+    "Model 100"
+   ]
+  },
+  "Sextans": {
+   "attribute": "Melee + Electric",
+   "class": "Support",
+   "sets": [
+    {
+     "note": "",
+     "set": "Close Assault"
+    }
+   ],
+   "signature": "Twilight Rose",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "Blade",
+   "weapons": [
+    "Twilight Rose",
+    "Law of Causality",
+    "Crowned Jackelope",
+    "Night Serpent",
+    "Pluma Edge",
+    "Gray Thorns"
+   ]
+  },
+  "Sharkry": {
+   "attribute": "Medium Ammo + Burn",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "WITHOUT Expansion Key",
+     "set": "Phase Strike"
+    },
+    {
+     "note": "WITH Expansion Key",
+     "set": "Burn Boost"
+    }
+   ],
+   "signature": null,
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "AR",
+   "weapons": [
+    "Planeta",
+    "Golden Melody",
+    "Guerno",
+    "QBZ-191"
+   ]
+  },
+  "Soppo": {
+   "attribute": "Medium Ammo + Freeze",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Phase Strike"
+    }
+   ],
+   "signature": "Skysunderer's Howl",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "AR",
+   "weapons": [
+    "Capitoline",
+    "Skysunderer's Howl",
+    "Planeta",
+    "Golden Melody",
+    "QBZ-191"
+   ]
+  },
+  "Springfield": {
+   "attribute": "Heavy Ammo + Hydro",
+   "class": "Support",
+   "sets": [
+    {
+     "note": "",
+     "set": "Summon Boost"
+    }
+   ],
+   "signature": "Radiance",
+   "stats": [
+    "Health Boost",
+    "Health",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "HP% > HP > CRIT% > CRIT DMG%",
+   "weapon_type": "RF",
+   "weapons": [
+    "Radiance",
+    "Bittersweet Caramel",
+    "Samosek",
+    "M1903 Springfield"
+   ]
+  },
+  "Suomi": {
+   "attribute": "Light Ammo + Freeze",
+   "class": "Support",
+   "sets": [
+    {
+     "note": "Cost effectiveness",
+     "set": "Phase Strike"
+    },
+    {
+     "note": "",
+     "set": "Ultimate Pursuit"
+    },
+    {
+     "note": "ONLY if Suomi has V1",
+     "set": "Emergency Repair"
+    }
+   ],
+   "signature": "Unspoken Calling",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Health Boost",
+    "Defense Boost"
+   ],
+   "stats_text": "ATK% > ATK > HP% > DEF% (It's recommended to stack her ATK until it's at least equal to your party member's HP to maximize her shield she grants on her Ultimate)",
+   "weapon_type": "SMG",
+   "weapons": [
+    "Unspoken Calling",
+    "Classified Manuscript",
+    "Juggernaut",
+    "Svarog",
+    "Suomi"
+   ]
+  },
+  "Tololo": {
+   "attribute": "Medium Ammo + Hydro",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "V1 and below",
+     "set": "Phase Strike"
+    },
+    {
+     "note": "Becomes better at V2 and beyond",
+     "set": "Hydro Boost"
+    }
+   ],
+   "signature": "Planeta",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "AR",
+   "weapons": [
+    "Planeta",
+    "Guerno",
+    "Golden Melody",
+    "QBZ-191"
+   ]
+  },
+  "Ullrid": {
+   "attribute": "Melee + Light Ammo",
+   "class": "Vanguard",
+   "sets": [
+    {
+     "note": "",
+     "set": "Close Assault"
+    }
+   ],
+   "signature": "Rectrix",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "Blade",
+   "weapons": [
+    "Rectrix",
+    "Pluma Edge",
+    "Crowned Jackelope",
+    "Hare"
+   ]
+  },
+  "Vector": {
+   "attribute": "Light Ammo + Burn",
+   "class": "Support",
+   "sets": [
+    {
+     "note": "",
+     "set": "Burn Boost"
+    }
+   ],
+   "signature": "Banshee's Whisper",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "SMG",
+   "weapons": [
+    "Banshee's Whisper",
+    "Classified Manuscript",
+    "Svarog",
+    "Ksvec .45 ACP"
+   ]
+  },
+  "Vepley": {
+   "attribute": "Shotgun Ammo",
+   "class": "Vanguard",
+   "sets": [
+    {
+     "note": "",
+     "set": "Physical Boost"
+    }
+   ],
+   "signature": "Heart Seeker",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "SG",
+   "weapons": [
+    "Heart Seeker",
+    "Expeditionary Pigeon",
+    "Mezzaluna",
+    "M1 Super 90"
+   ]
+  },
+  "Voymastina": {
+   "attribute": "Melee + Medium Ammo",
+   "class": "Sentinel",
+   "sets": [
+    {
+     "note": "",
+     "set": "Close Assault"
+    }
+   ],
+   "signature": "6P71",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "AR",
+   "weapons": [
+    "AK-15",
+    "Planeta",
+    "Golden Melody",
+    "Kalashnikov Assault Rifle 15"
+   ]
+  },
+  "Welrod": {
+   "attribute": "Light Ammo + Corrosion",
+   "class": "Bulwark",
+   "sets": [
+    {
+     "note": "",
+     "set": "Corrosion Boost"
+    }
+   ],
+   "signature": "Silent Sanction",
+   "stats": [
+    "Health Boost",
+    "Health",
+    "Attack Boost",
+    "Attack"
+   ],
+   "stats_text": "HP% > HP > ATK% > ATK",
+   "weapon_type": "HG",
+   "weapons": [
+    "Silent Sanction",
+    "Hestia",
+    "Papa-Figo",
+    "Mark 23 Pistol",
+    "Nagant M1895"
+   ]
+  },
+  "Yoohee": {
+   "attribute": "Medium Ammo",
+   "class": "Support",
+   "sets": [
+    {
+     "note": "",
+     "set": "Physical Boost"
+    }
+   ],
+   "signature": "Dazzling Sparkles",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "AR",
+   "weapons": [
+    "Dazzling Sparkles",
+    "Planeta",
+    "Golden Melody",
+    "K2"
+   ]
+  },
+  "Zhaohui": {
+   "attribute": "Light Ammo + Hydro",
+   "class": "Vanguard",
+   "sets": [
+    {
+     "note": "",
+     "set": "Phase Strike"
+    }
+   ],
+   "signature": "Juggernaut",
+   "stats": [
+    "Attack Boost",
+    "Attack",
+    "Crit Rate",
+    "Critical Damage"
+   ],
+   "stats_text": "ATK% > ATK > CRIT% > CRIT DMG%",
+   "weapon_type": "SMG",
+   "weapons": [
+    "Juggernaut",
+    "Classified Manuscript",
+    "Svarog",
+    "CS/LS06"
+   ]
+  }
+ },
+ "set_effects": {
+  "Allay Support": "When using defense skills, additionally applies Area Defense II to allied units for 2 turns.",
+  "Any Phase Boost": "OTs-14 deals Resonance damage. Any 20% phase set (not physical) will work on her.",
+  "Burn Boost": "When dealing Burn damage, the damage is increased by 20%.",
+  "Close Assault": "Damage dealt is increased by 12%. When dealing melee damage, damage is additionally increased by 24%.",
+  "Corrosion Boost": "When dealing Corrosion damage, the damage is increased by 20%.",
+  "Electric Boost": "When dealing Electric damage, the damage is increased by 20%.",
+  "Emergency Repair": "If the allied unit's HP is fully healed by an active skill, restores 2 points of their Stability Index. Triggers up to once per turn.",
+  "Freeze Boost": "When dealing Freeze damage, the damage is increased by 20%.",
+  "Hydro Boost": "When dealing Hydro damage, the damage is increased by 20%.",
+  "Phase Strike": "Deals 15% increased damage to targets with Phase Element debuffs.",
+  "Physical Boost": "When dealing Physical damage, the damage is increased by 20%.",
+  "Summon Boost": "When the user's summoned entity is on the battlefield, the damage dealt by both the user and their summon is increased by 20%",
+  "Ultimate Pursuit": "Increases the damage, healing, and shield effects of Ultimate skills by 5%. Gains 1 stack after each use of an Ultimate skill, up to a maximum of 4 stacks."
+ },
+ "source": "Doll reference workbook compiled from the official GFL2 release notes (skills, keys, V-levels, weapons, recommended stats and sets); rebuilt with tools/build_dolls_json.py",
+ "weapons": {
+  ".380 Curva": {
+   "rarity": "4*",
+   "signature_of": "Colphne",
+   "type": "HG"
+  },
+  ".50 Nemesis": {
+   "rarity": "4*",
+   "signature_of": "Nemesis",
+   "type": "RF"
+  },
+  "12-gauge double-barrel shotgun": {
+   "rarity": "4*",
+   "signature_of": "Helen",
+   "type": "SG"
+  },
+  "416": {
+   "rarity": "4*",
+   "signature_of": "Klukai",
+   "type": "AR"
+  },
+  "6P33": {
+   "rarity": "5*",
+   "signature_of": "Alva",
+   "type": "AR"
+  },
+  "6P71": {
+   "rarity": "5*",
+   "signature_of": "Voymastina",
+   "type": "AR"
+  },
+  "AK-15": {
+   "rarity": "5*",
+   "signature_of": "Voymastina",
+   "type": "AR"
+  },
+  "AK12": {
+   "rarity": "4*",
+   "signature_of": "Koleda",
+   "type": "AR"
+  },
+  "Aglaea": {
+   "rarity": "5*",
+   "signature_of": "Andoris",
+   "type": "AR"
+  },
+  "Aldebaran": {
+   "rarity": "5*",
+   "signature_of": "Colphne: Doppelgänger",
+   "type": "RF"
+  },
+  "Amanita": {
+   "rarity": "5*",
+   "signature_of": "Peri",
+   "type": "SMG"
+  },
+  "Antinomy": {
+   "rarity": "5*",
+   "signature_of": "Harpsy",
+   "type": "SMG"
+  },
+  "Arcana": {
+   "rarity": "5*",
+   "signature_of": null,
+   "type": "RF"
+  },
+  "Argent Wing Pisty": {
+   "rarity": "5*",
+   "signature_of": "Eagletta",
+   "type": "HG"
+  },
+  "Auto-12": {
+   "rarity": "4*",
+   "signature_of": "Lind",
+   "type": "SG"
+  },
+  "Banshee's Whisper": {
+   "rarity": "5*",
+   "signature_of": "Vector",
+   "type": "SMG"
+  },
+  "Bittersweet Caramel": {
+   "rarity": "5*",
+   "signature_of": "Makiatto",
+   "type": "RF"
+  },
+  "Blackthorn": {
+   "rarity": "4*",
+   "signature_of": "Agent",
+   "type": "MG"
+  },
+  "CS/LS06": {
+   "rarity": "4*",
+   "signature_of": "Zhaohui",
+   "type": "SMG"
+  },
+  "CZ75": {
+   "rarity": "4*",
+   "signature_of": "Faye",
+   "type": "HG"
+  },
+  "Capitoline": {
+   "rarity": "5*",
+   "signature_of": "OTs-14",
+   "type": "AR"
+  },
+  "Chernobog": {
+   "rarity": "5*",
+   "signature_of": "Koleda",
+   "type": "AR"
+  },
+  "Classified Manuscript": {
+   "rarity": "5*",
+   "signature_of": null,
+   "type": "SMG"
+  },
+  "Compass of Repentance": {
+   "rarity": "5*",
+   "signature_of": "Asteria",
+   "type": "AR"
+  },
+  "Crimson Covenant": {
+   "rarity": "5*",
+   "signature_of": "Sakura",
+   "type": "SMG"
+  },
+  "Crowned Jackelope": {
+   "rarity": "5*",
+   "signature_of": null,
+   "type": "Blade"
+  },
+  "DSR-50": {
+   "rarity": "4*",
+   "signature_of": "Loreley",
+   "type": "RF"
+  },
+  "Daydream": {
+   "rarity": "5*",
+   "signature_of": "Mechty",
+   "type": "AR"
+  },
+  "Dazzling Sparkles": {
+   "rarity": "5*",
+   "signature_of": "Yoohee",
+   "type": "AR"
+  },
+  "Desert Eagle": {
+   "rarity": "4*",
+   "signature_of": "Eagletta",
+   "type": "HG"
+  },
+  "Echoes of Sorrow": {
+   "rarity": null,
+   "signature_of": null,
+   "type": null
+  },
+  "Eulogistic Verse": {
+   "rarity": "5*",
+   "signature_of": "Dushevnaya",
+   "type": "RF"
+  },
+  "Expeditionary Pigeon": {
+   "rarity": "5*",
+   "signature_of": null,
+   "type": "SG"
+  },
+  "Feral Fang": {
+   "rarity": "5*",
+   "signature_of": "Faelynn",
+   "type": "AR"
+  },
+  "Fluffy Nova": {
+   "rarity": "5*",
+   "signature_of": "Mityl",
+   "type": "SMG"
+  },
+  "G11": {
+   "rarity": "4*",
+   "signature_of": "Mechty",
+   "type": "AR"
+  },
+  "G36-Compact": {
+   "rarity": "4*",
+   "signature_of": "Cecilia",
+   "type": "AR"
+  },
+  "G36K-KSK": {
+   "rarity": "4*",
+   "signature_of": "Andoris",
+   "type": "AR"
+  },
+  "G41": {
+   "rarity": "4*",
+   "signature_of": "Faelynn",
+   "type": "AR"
+  },
+  "Gaia's End": {
+   "rarity": "5*",
+   "signature_of": "Destroyer",
+   "type": "SG"
+  },
+  "General Liu Rifle": {
+   "rarity": "4*",
+   "signature_of": "Liushih",
+   "type": "RF"
+  },
+  "Golden Melody": {
+   "rarity": "5*",
+   "signature_of": "Qiongjiu",
+   "type": "AR"
+  },
+  "Gray Thorns": {
+   "rarity": "4*",
+   "signature_of": "Phaetusa",
+   "type": "Blade"
+  },
+  "Groza-3": {
+   "rarity": "4*",
+   "signature_of": "OTs-14",
+   "type": "AR"
+  },
+  "Guardian Silverwing": {
+   "rarity": "5*",
+   "signature_of": "Nikketa",
+   "type": "RF"
+  },
+  "Guerno": {
+   "rarity": "5*",
+   "signature_of": null,
+   "type": "AR"
+  },
+  "Hare": {
+   "rarity": "4*",
+   "signature_of": "Krolik",
+   "type": "Blade"
+  },
+  "Heart Seeker": {
+   "rarity": "5*",
+   "signature_of": "Vepley",
+   "type": "SG"
+  },
+  "Heavy Strings": {
+   "rarity": "5*",
+   "signature_of": "Daiyan",
+   "type": "AR"
+  },
+  "Heckler & Koch G11": {
+   "rarity": "4*",
+   "signature_of": "Mechty",
+   "type": "AR"
+  },
+  "Heckler & Koch UMP40": {
+   "rarity": "4*",
+   "signature_of": "Lainie",
+   "type": "SMG"
+  },
+  "Hestia": {
+   "rarity": "5*",
+   "signature_of": "Faye",
+   "type": "HG"
+  },
+  "Iaso": {
+   "rarity": "5*",
+   "signature_of": "Florence",
+   "type": "HG"
+  },
+  "Intervention 200": {
+   "rarity": "4*",
+   "signature_of": "Cheyanne",
+   "type": "RF"
+  },
+  "Iron Mane": {
+   "rarity": "4*",
+   "signature_of": "Destroyer",
+   "type": "SG"
+  },
+  "Juggernaut": {
+   "rarity": "5*",
+   "signature_of": "Zhaohui",
+   "type": "SMG"
+  },
+  "K2": {
+   "rarity": "4*",
+   "signature_of": "Yoohee",
+   "type": "AR"
+  },
+  "KSVK": {
+   "rarity": "4*",
+   "signature_of": "Dushevnaya",
+   "type": "RF"
+  },
+  "Kalashnikov Assault Rifle 15": {
+   "rarity": "4*",
+   "signature_of": "Voymastina",
+   "type": "AR"
+  },
+  "Ksvec .45 ACP": {
+   "rarity": "4*",
+   "signature_of": "Vector",
+   "type": "SMG"
+  },
+  "Lahti-Saloranta M/26": {
+   "rarity": "4*",
+   "signature_of": "Balthilde",
+   "type": "MG"
+  },
+  "Lamento": {
+   "rarity": "4*",
+   "signature_of": "Igla",
+   "type": "Blade"
+  },
+  "Law of Causality": {
+   "rarity": "5*",
+   "signature_of": "Phaetusa",
+   "type": "Blade"
+  },
+  "Leaping Tiger": {
+   "rarity": "5*",
+   "signature_of": "Jiangyu (old)",
+   "type": "AR"
+  },
+  "Lewis gun": {
+   "rarity": "4*",
+   "signature_of": "Lewis",
+   "type": "MG"
+  },
+  "Löwenjunges": {
+   "rarity": "5*",
+   "signature_of": "Lenna",
+   "type": "SMG"
+  },
+  "M1 Super 90": {
+   "rarity": "4*",
+   "signature_of": "Lotta",
+   "type": "SG"
+  },
+  "M1903 Springfield": {
+   "rarity": "4*",
+   "signature_of": "Springfield",
+   "type": "RF"
+  },
+  "MP5H1": {
+   "rarity": "4*",
+   "signature_of": "Peri",
+   "type": "SMG"
+  },
+  "MP7H1": {
+   "rarity": "4*",
+   "signature_of": "Cheeta",
+   "type": "SMG"
+  },
+  "Maid's Rules": {
+   "rarity": "5*",
+   "signature_of": "Centaureissi",
+   "type": "AR"
+  },
+  "Mark 23 Pistol": {
+   "rarity": "4*",
+   "signature_of": "Basti",
+   "type": "HG"
+  },
+  "Mezzaluna": {
+   "rarity": "5*",
+   "signature_of": "Sabrina",
+   "type": "SG"
+  },
+  "Mjölnir": {
+   "rarity": "5*",
+   "signature_of": null,
+   "type": "MG"
+  },
+  "Model 100": {
+   "rarity": "4*",
+   "signature_of": "Sakura",
+   "type": "SMG"
+  },
+  "Model ARM": {
+   "rarity": "4*",
+   "signature_of": "Littara",
+   "type": "MG"
+  },
+  "Model Alpha": {
+   "rarity": "4*",
+   "signature_of": "Tololo",
+   "type": "AR"
+  },
+  "Nagant M1895": {
+   "rarity": "4*",
+   "signature_of": "Nagant",
+   "type": "HG"
+  },
+  "Night Serpent": {
+   "rarity": "4*",
+   "signature_of": "Sextans",
+   "type": "Blade"
+  },
+  "Night-Wayfaring Cardamom": {
+   "rarity": "5*",
+   "signature_of": "Cheyanne",
+   "type": "RF"
+  },
+  "Nighttide Nocturne": {
+   "rarity": "5*",
+   "signature_of": "Loreley",
+   "type": "RF"
+  },
+  "Nikonova 94": {
+   "rarity": "4*",
+   "signature_of": "Alva",
+   "type": "AR"
+  },
+  "Njörðr": {
+   "rarity": "5*",
+   "signature_of": "Balthilde",
+   "type": "MG"
+  },
+  "OTs-14": {
+   "rarity": "4*",
+   "signature_of": "Groza",
+   "type": "AR"
+  },
+  "Ominious Key": {
+   "rarity": "5*",
+   "signature_of": "Agent",
+   "type": "MG"
+  },
+  "Optical Illusion": {
+   "rarity": "5*",
+   "signature_of": "Peritya",
+   "type": "MG"
+  },
+  "P90": {
+   "rarity": "4*",
+   "signature_of": "Mityl",
+   "type": "SMG"
+  },
+  "PPSh-41": {
+   "rarity": "4*",
+   "signature_of": "Papasha",
+   "type": "SMG"
+  },
+  "Papa-Figo": {
+   "rarity": "5*",
+   "signature_of": null,
+   "type": "HG"
+  },
+  "Pecheneg-SP": {
+   "rarity": "4*",
+   "signature_of": "Peritya",
+   "type": "MG"
+  },
+  "Perihelion": {
+   "rarity": "5*",
+   "signature_of": "Lainie",
+   "type": "SMG"
+  },
+  "Pistolet 15": {
+   "rarity": "4*",
+   "signature_of": "Florence",
+   "type": "HG"
+  },
+  "Planeta": {
+   "rarity": "5*",
+   "signature_of": "Tololo",
+   "type": "AR"
+  },
+  "Pluma Edge": {
+   "rarity": "4*",
+   "signature_of": "Ullrid",
+   "type": "Blade"
+  },
+  "QBZ-191": {
+   "rarity": "4*",
+   "signature_of": "Qiongjiu",
+   "type": "AR"
+  },
+  "QBZ-97": {
+   "rarity": "4*",
+   "signature_of": "Jiangyu (old)",
+   "type": "AR"
+  },
+  "RO635": {
+   "rarity": "4*",
+   "signature_of": "Robella",
+   "type": "SMG"
+  },
+  "Radiance": {
+   "rarity": "5*",
+   "signature_of": "Springfield",
+   "type": "RF"
+  },
+  "Rectrix": {
+   "rarity": "5*",
+   "signature_of": "Ullrid",
+   "type": "Blade"
+  },
+  "Requiem of Doom": {
+   "rarity": "5*",
+   "signature_of": "Basti",
+   "type": "HG"
+  },
+  "Retired .380 Curva": {
+   "rarity": "3*",
+   "signature_of": "Colphne",
+   "type": "HG"
+  },
+  "Retired .50 Nemesis": {
+   "rarity": "3*",
+   "signature_of": "Nemesis",
+   "type": "RF"
+  },
+  "Retired 12-gauge double-barrel shotgun": {
+   "rarity": "3*",
+   "signature_of": "Helen",
+   "type": "SG"
+  },
+  "Retired 416": {
+   "rarity": "3*",
+   "signature_of": "Klukai",
+   "type": "AR"
+  },
+  "Retired AK12": {
+   "rarity": "3*",
+   "signature_of": "Koleda",
+   "type": "AR"
+  },
+  "Retired Auto-12": {
+   "rarity": "3*",
+   "signature_of": "Lind",
+   "type": "SG"
+  },
+  "Retired Blackthorn": {
+   "rarity": "3*",
+   "signature_of": "Agent",
+   "type": "MG"
+  },
+  "Retired CS/LS06": {
+   "rarity": "3*",
+   "signature_of": "Zhaohui",
+   "type": "SMG"
+  },
+  "Retired CZ75": {
+   "rarity": "3*",
+   "signature_of": "Faye",
+   "type": "HG"
+  },
+  "Retired DSR-50": {
+   "rarity": "3*",
+   "signature_of": "Loreley",
+   "type": "RF"
+  },
+  "Retired Desert Eagle": {
+   "rarity": "3*",
+   "signature_of": "Eagletta",
+   "type": "HG"
+  },
+  "Retired G11": {
+   "rarity": "3*",
+   "signature_of": "Mechty",
+   "type": "AR"
+  },
+  "Retired G36-Compact": {
+   "rarity": "3*",
+   "signature_of": "Cecilia",
+   "type": "AR"
+  },
+  "Retired G36K-KSK": {
+   "rarity": "3*",
+   "signature_of": "Andoris",
+   "type": "AR"
+  },
+  "Retired G41": {
+   "rarity": "3*",
+   "signature_of": "Faelynn",
+   "type": "AR"
+  },
+  "Retired General Liu Rifle": {
+   "rarity": "3*",
+   "signature_of": "Liushih",
+   "type": "RF"
+  },
+  "Retired Gray Thorns": {
+   "rarity": "3*",
+   "signature_of": "Phaetusa",
+   "type": "Blade"
+  },
+  "Retired Groza-3": {
+   "rarity": "3*",
+   "signature_of": "OTs-14",
+   "type": "AR"
+  },
+  "Retired Hare": {
+   "rarity": "3*",
+   "signature_of": "Krolik",
+   "type": "Blade"
+  },
+  "Retired Heckler & Koch UMP40": {
+   "rarity": "3*",
+   "signature_of": "Lainie",
+   "type": "SMG"
+  },
+  "Retired Intervention 200": {
+   "rarity": "3*",
+   "signature_of": "Cheyanne",
+   "type": "RF"
+  },
+  "Retired Iron Mane": {
+   "rarity": "3*",
+   "signature_of": "Destroyer",
+   "type": "SG"
+  },
+  "Retired K2": {
+   "rarity": "3*",
+   "signature_of": "Yoohee",
+   "type": "AR"
+  },
+  "Retired KSVK": {
+   "rarity": "3*",
+   "signature_of": "Dushevnaya",
+   "type": "RF"
+  },
+  "Retired Kalashnikov Assault Rifle 15": {
+   "rarity": "3*",
+   "signature_of": "Voymastina",
+   "type": "AR"
+  },
+  "Retired Ksvec .45 ACP": {
+   "rarity": "3*",
+   "signature_of": "Vector",
+   "type": "SMG"
+  },
+  "Retired Lahti-Saloranta M/26": {
+   "rarity": "3*",
+   "signature_of": "Balthilde",
+   "type": "MG"
+  },
+  "Retired Lamento": {
+   "rarity": "3*",
+   "signature_of": "Igla",
+   "type": "Blade"
+  },
+  "Retired Lewis gun": {
+   "rarity": "3*",
+   "signature_of": "Lewis",
+   "type": "MG"
+  },
+  "Retired M1 Super 90": {
+   "rarity": "3*",
+   "signature_of": "Lotta",
+   "type": "SG"
+  },
+  "Retired M1903 Springfield": {
+   "rarity": "3*",
+   "signature_of": "Springfield",
+   "type": "RF"
+  },
+  "Retired MP7H1": {
+   "rarity": "3*",
+   "signature_of": "Cheeta",
+   "type": "SMG"
+  },
+  "Retired Mark 23 Pistol": {
+   "rarity": "3*",
+   "signature_of": "Basti",
+   "type": "HG"
+  },
+  "Retired Model 100": {
+   "rarity": "3*",
+   "signature_of": "Sakura",
+   "type": "SMG"
+  },
+  "Retired Model ARM": {
+   "rarity": "3*",
+   "signature_of": "Littara",
+   "type": "MG"
+  },
+  "Retired Model Alpha": {
+   "rarity": "3*",
+   "signature_of": "Tololo",
+   "type": "AR"
+  },
+  "Retired Nagant M1895": {
+   "rarity": "3*",
+   "signature_of": "Nagant",
+   "type": "HG"
+  },
+  "Retired Night Serpent": {
+   "rarity": "3*",
+   "signature_of": "Sextans",
+   "type": "Blade"
+  },
+  "Retired Nikonova 94": {
+   "rarity": "3*",
+   "signature_of": "Alva",
+   "type": "AR"
+  },
+  "Retired OTs-14": {
+   "rarity": "3*",
+   "signature_of": "Groza",
+   "type": "AR"
+  },
+  "Retired P90": {
+   "rarity": "3*",
+   "signature_of": "Mityl",
+   "type": "SMG"
+  },
+  "Retired PPSh-41": {
+   "rarity": "3*",
+   "signature_of": "Papasha",
+   "type": "SMG"
+  },
+  "Retired Pecheneg-SP": {
+   "rarity": "3*",
+   "signature_of": "Peritya",
+   "type": "MG"
+  },
+  "Retired Pistolet 15": {
+   "rarity": "3*",
+   "signature_of": "Florence",
+   "type": "HG"
+  },
+  "Retired Pluma Edge": {
+   "rarity": "3*",
+   "signature_of": "Ullrid",
+   "type": "Blade"
+  },
+  "Retired QBZ-191": {
+   "rarity": "3*",
+   "signature_of": "Qiongjiu",
+   "type": "AR"
+  },
+  "Retired QBZ-97": {
+   "rarity": "3*",
+   "signature_of": "Jiangyu (old)",
+   "type": "AR"
+  },
+  "Retired RO635": {
+   "rarity": "3*",
+   "signature_of": "Robella",
+   "type": "SMG"
+  },
+  "Retired Robinson Modular Rifle": {
+   "rarity": "3*",
+   "signature_of": "Sharkry",
+   "type": "AR"
+  },
+  "Retired SOPMOD 2 tactical rifle": {
+   "rarity": "3*",
+   "signature_of": "Soppo",
+   "type": "AR"
+  },
+  "Retired ST AR-15": {
+   "rarity": "3*",
+   "signature_of": "Asteria",
+   "type": "AR"
+  },
+  "Retired Sportivo Calibro 12": {
+   "rarity": "3*",
+   "signature_of": "Sabrina",
+   "type": "SG"
+  },
+  "Retired Stechkin": {
+   "rarity": "3*",
+   "signature_of": "Ksenia",
+   "type": "HG"
+  },
+  "Retired Sturmgewehr G36": {
+   "rarity": "3*",
+   "signature_of": "Centaureissi",
+   "type": "AR"
+  },
+  "Retired Sturmgewhr 28": {
+   "rarity": "3*",
+   "signature_of": "Belka",
+   "type": "AR"
+  },
+  "Retired Suomi": {
+   "rarity": "3*",
+   "signature_of": "Suomi",
+   "type": "SMG"
+  },
+  "Retired TMP": {
+   "rarity": "3*",
+   "signature_of": "Harpsy",
+   "type": "SMG"
+  },
+  "Retired Three-Line Rifle M1891": {
+   "rarity": "3*",
+   "signature_of": "Mosin Nagant",
+   "type": "RF"
+  },
+  "Retired Type 95": {
+   "rarity": "3*",
+   "signature_of": "Daiyan",
+   "type": "AR"
+  },
+  "Retired Type 97 Shotgun": {
+   "rarity": "3*",
+   "signature_of": "Qiuhua",
+   "type": "SG"
+  },
+  "Retired UMP45": {
+   "rarity": "3*",
+   "signature_of": "Leva",
+   "type": "SMG"
+  },
+  "Retired UMP9": {
+   "rarity": "3*",
+   "signature_of": "Lenna",
+   "type": "SMG"
+  },
+  "Retired VSK-94": {
+   "rarity": "3*",
+   "signature_of": "Nikketa",
+   "type": "RF"
+  },
+  "Retired Vepr-12": {
+   "rarity": "3*",
+   "signature_of": "Vepley",
+   "type": "SG"
+  },
+  "Retired W 2000": {
+   "rarity": "3*",
+   "signature_of": "Makiatto",
+   "type": "RF"
+  },
+  "Retired Welrod MK II": {
+   "rarity": "3*",
+   "signature_of": "Welrod",
+   "type": "HG"
+  },
+  "Robinson Modular Rifle": {
+   "rarity": "4*",
+   "signature_of": "Sharkry",
+   "type": "AR"
+  },
+  "SOPMOD 2 tactical rifle": {
+   "rarity": "4*",
+   "signature_of": "Soppo",
+   "type": "AR"
+  },
+  "ST AR-15": {
+   "rarity": "4*",
+   "signature_of": "Asteria",
+   "type": "AR"
+  },
+  "Samosek": {
+   "rarity": "5*",
+   "signature_of": "Mosin Nagant",
+   "type": "RF"
+  },
+  "Schlitzohr": {
+   "rarity": "5*",
+   "signature_of": "Leva",
+   "type": "SMG"
+  },
+  "Shadow Runner": {
+   "rarity": "5*",
+   "signature_of": "Liushih",
+   "type": "RF"
+  },
+  "Silent Aegis": {
+   "rarity": "5*",
+   "signature_of": "Helen",
+   "type": "SG"
+  },
+  "Silent Sanction": {
+   "rarity": "5*",
+   "signature_of": "Welrod",
+   "type": "HG"
+  },
+  "Skylla": {
+   "rarity": "5*",
+   "signature_of": "Klukai",
+   "type": "AR"
+  },
+  "Skysunderer's Howl": {
+   "rarity": "5*",
+   "signature_of": "Soppo",
+   "type": "AR"
+  },
+  "Snotra": {
+   "rarity": "5*",
+   "signature_of": "Cecilia",
+   "type": "AR"
+  },
+  "Sportivo Calibro 12": {
+   "rarity": "4*",
+   "signature_of": "Sabrina",
+   "type": "SG"
+  },
+  "Stechkin": {
+   "rarity": "4*",
+   "signature_of": "Ksenia",
+   "type": "HG"
+  },
+  "Sturmgewehr G36": {
+   "rarity": "4*",
+   "signature_of": "Centaureissi",
+   "type": "AR"
+  },
+  "Sturmgewhr 28": {
+   "rarity": "4*",
+   "signature_of": "Belka",
+   "type": "AR"
+  },
+  "Suomi": {
+   "rarity": "4*",
+   "signature_of": "Suomi",
+   "type": "SMG"
+  },
+  "Svarog": {
+   "rarity": "5*",
+   "signature_of": "Papasha",
+   "type": "SMG"
+  },
+  "Sybil": {
+   "rarity": "5*",
+   "signature_of": "Nemesis: Gnosis",
+   "type": "RF"
+  },
+  "Sylvan Elf": {
+   "rarity": "5*",
+   "signature_of": "Belka",
+   "type": "AR"
+  },
+  "TMP": {
+   "rarity": "4*",
+   "signature_of": "Harpsy",
+   "type": "SMG"
+  },
+  "The Dying Swan": {
+   "rarity": "5*",
+   "signature_of": "Igla",
+   "type": "Blade"
+  },
+  "Thorn Criterion": {
+   "rarity": "5*",
+   "signature_of": "Lind",
+   "type": "SG"
+  },
+  "Three-Line Rifle M1891": {
+   "rarity": "4*",
+   "signature_of": "Mosin Nagant",
+   "type": "RF"
+  },
+  "Toysmith": {
+   "rarity": "5*",
+   "signature_of": "Lewis",
+   "type": "MG"
+  },
+  "Trailblazer": {
+   "rarity": "5*",
+   "signature_of": "Qiuhua",
+   "type": "SG"
+  },
+  "Twilight Rose": {
+   "rarity": "5*",
+   "signature_of": "Sextans",
+   "type": "Blade"
+  },
+  "Type 95": {
+   "rarity": "4*",
+   "signature_of": "Daiyan",
+   "type": "AR"
+  },
+  "Type 97 Shotgun": {
+   "rarity": "4*",
+   "signature_of": "Qiuhua",
+   "type": "SG"
+  },
+  "UMP45": {
+   "rarity": "4*",
+   "signature_of": "Leva",
+   "type": "SMG"
+  },
+  "UMP9": {
+   "rarity": "4*",
+   "signature_of": "Lenna",
+   "type": "SMG"
+  },
+  "Unspoken Calling": {
+   "rarity": "5*",
+   "signature_of": "Suomi",
+   "type": "SMG"
+  },
+  "VSK-94": {
+   "rarity": "4*",
+   "signature_of": "Nikketa",
+   "type": "RF"
+  },
+  "Vepr-12": {
+   "rarity": "4*",
+   "signature_of": "Vepley",
+   "type": "SG"
+  },
+  "W 2000": {
+   "rarity": "4*",
+   "signature_of": "Makiatto",
+   "type": "RF"
+  },
+  "Wanderer's Magnum": {
+   "rarity": "5*",
+   "signature_of": "Robella",
+   "type": "SMG"
+  },
+  "Welrod MK II": {
+   "rarity": "4*",
+   "signature_of": "Welrod",
+   "type": "HG"
+  }
+ }
+}

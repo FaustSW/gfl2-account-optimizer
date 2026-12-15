@@ -1,0 +1,19 @@
+{
+ "_about": "Fire Control (APC) share codes for the example Corrosion team at V0. Each code follows that doll's V0 turn rotation from the community 'GFL2 EN Gunsmoke Frontline Doll Info' sheet: Nemesis: Gnosis S1 + Ult on odd turns and S2 on even turns; Basti S2 first, Ult when ready; Lind Radio Invitation on turn 1 (Fixed Key 3, used on Basti), then Ult + S1 / S2; OTs-14 S2 every turn with S1 or her Ult form's Critical Blasts; Klukai S1 every turn (she has no Ult rotation below V3). A code can carry the skill level of the doll it was shared from. If the game marks a row in red because your doll's skill is a different level, the formation run re-picks the same skill at your level. Codes for other dolls or V-levels can be added under 'bossing' or 'general', or set per formation in the Planner tab.",
+ "bossing": {
+  "Nemesis: Gnosis": "APC:Af8pyAAhDhA+CPYTDhA+CPYTDhA+CPYTDhA+CAA=",
+  "Basti": "APC:AdYpxAAg9hM+CAA=",
+  "Lind": "APC:AV4pLAAg3hc+CA4Q9hMA",
+  "OTs-14": "APC:AfoppAAh9hMmDPYTDhD2Ez4I3hfeF94X9hMOEPYTPgjeF94X9hMOEPYTPgjeF94XAA==",
+  "Klukai": "APC:AR4pmgAgDhAA"
+ },
+ "general": {},
+ "_default": {},
+ "movement": {
+  "Nemesis: Gnosis": "Aggressive",
+  "Basti": "Balanced",
+  "Lind": "Aggressive",
+  "OTs-14": "Aggressive",
+  "Klukai": "Aggressive"
+ }
+}

@@ -1,0 +1,1 @@
+Copied from https://github.com/aayu3/GrowthDataOptimizer commit 5dbf1a2546130ec4d7d9e9d884a24d601bef8491 (2026-08-28 00:11:33 -0700), MIT license, Aaron Yu.

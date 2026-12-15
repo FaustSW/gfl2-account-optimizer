@@ -1,0 +1,247 @@
+{
+ "_about": "Best 5* Universal Skill Keys per doll, best first, named by the doll each key belongs to. Picks for the example Corrosion team follow the 'Best in slot' lists in the community GFL2 EN Gunsmoke Frontline Doll Info sheet; picks for other dolls are general recommendations. Keys you don't own are skipped.",
+ "_default": [
+  "Cheyanne",
+  "Koleda",
+  "Lind",
+  "Jiangyu",
+  "Belka",
+  "Harpsy"
+ ],
+ "Agent": [
+  "Lind",
+  "Mityl",
+  "Cheyanne",
+  "Koleda",
+  "Belka",
+  "Harpsy"
+ ],
+ "Asteria": [
+  "Voymastina",
+  "Lainie",
+  "Cheyanne",
+  "Koleda",
+  "Jiangyu"
+ ],
+ "Voymastina": [
+  "Lainie",
+  "Cheyanne",
+  "Koleda",
+  "Voymastina",
+  "Yoohee",
+  "Jiangyu",
+  "Belka"
+ ],
+ "Yoohee": [
+  "Faye"
+ ],
+ "Lainie": [
+  "Lainie",
+  "Cheyanne",
+  "Yoohee",
+  "Koleda",
+  "Harpsy",
+  "Belka",
+  "Asteria"
+ ],
+ "Cheyanne": [
+  "Yoohee",
+  "Lainie",
+  "Cheyanne",
+  "Koleda",
+  "Jiangyu",
+  "Belka",
+  "Asteria",
+  "OTs-14"
+ ],
+ "Klukai": [
+  "Vector",
+  "Harpsy",
+  "Nemesis: Gnosis",
+  "Lind",
+  "Basti",
+  "Cheyanne",
+  "Koleda",
+  "Asteria"
+ ],
+ "Nemesis: Gnosis": [
+  "Vector",
+  "Nemesis: Gnosis",
+  "Lind",
+  "Basti",
+  "Cheyanne",
+  "Koleda",
+  "Yoohee"
+ ],
+ "Lind": [
+  "Vector",
+  "Nemesis: Gnosis",
+  "Lind",
+  "Basti",
+  "Cheyanne",
+  "Koleda",
+  "Harpsy",
+  "Asteria"
+ ],
+ "Basti": [
+  "Cheeta",
+  "Nemesis: Gnosis",
+  "Lind",
+  "Basti",
+  "Cheyanne",
+  "Koleda"
+ ],
+ "Mechty": [
+  "Basti",
+  "Lind",
+  "Nemesis: Gnosis",
+  "Cheyanne",
+  "Koleda"
+ ],
+ "Phaetusa": [
+  "Nemesis: Gnosis",
+  "Lind",
+  "Basti",
+  "Cheyanne",
+  "Koleda",
+  "Harpsy",
+  "Belka"
+ ],
+ "Tololo": [
+  "Lind",
+  "Mityl",
+  "Cheyanne",
+  "Koleda",
+  "Belka",
+  "Asteria",
+  "Jiangyu"
+ ],
+ "Springfield": [],
+ "Liushih": [
+  "Mechty",
+  "Liushih"
+ ],
+ "Koleda": [
+  "Koleda",
+  "Cheyanne",
+  "Lind",
+  "Mityl"
+ ],
+ "Mityl": [
+  "Mityl",
+  "Koleda",
+  "Lind",
+  "Cheyanne",
+  "Lainie",
+  "Yoohee",
+  "Harpsy"
+ ],
+ "Nikketa": [
+  "Nemesis: Gnosis",
+  "Liushih",
+  "Mityl",
+  "Lind",
+  "Cheyanne",
+  "Koleda"
+ ],
+ "Qiongjiu": [
+  "Vector",
+  "Qiuhua",
+  "Cheyanne",
+  "Lind",
+  "Koleda"
+ ],
+ "Sharkry": [
+  "Vector",
+  "Qiuhua",
+  "Cheyanne",
+  "Lind",
+  "Koleda",
+  "Belka"
+ ],
+ "Vector": [
+  "Vector",
+  "Lind",
+  "Cheyanne",
+  "Koleda",
+  "Harpsy",
+  "Jiangyu"
+ ],
+ "Loreley": [
+  "Vector",
+  "Lind",
+  "Cheyanne",
+  "Koleda"
+ ],
+ "Lewis": [
+  "Vector",
+  "Cheyanne",
+  "Koleda",
+  "Lind",
+  "Qiuhua",
+  "Asteria"
+ ],
+ "Qiuhua": [
+  "Vector",
+  "Qiuhua",
+  "Cheyanne",
+  "Lind",
+  "Koleda"
+ ],
+ "Centaureissi": [
+  "Vector",
+  "Qiuhua",
+  "Cheyanne",
+  "Lind",
+  "Koleda"
+ ],
+ "OTs-14": [
+  "OTs-14",
+  "Zhaohui",
+  "Vector",
+  "Lind",
+  "Cheyanne",
+  "Koleda",
+  "Lainie"
+ ],
+ "Leva": [
+  "Jiangyu",
+  "Lind",
+  "Cheyanne",
+  "Koleda",
+  "Belka",
+  "Harpsy"
+ ],
+ "Jiangyu": [
+  "Jiangyu",
+  "Lind",
+  "Cheyanne",
+  "Koleda",
+  "Belka",
+  "Harpsy"
+ ],
+ "Lenna": [
+  "Lind",
+  "Cheyanne",
+  "Koleda",
+  "Jiangyu",
+  "Harpsy"
+ ],
+ "Andoris": [],
+ "Belka": [
+  "Belka",
+  "Jiangyu",
+  "Lind",
+  "Cheyanne",
+  "Koleda",
+  "Harpsy"
+ ],
+ "Mosin Nagant": [
+  "Jiangyu",
+  "Lind",
+  "Cheyanne",
+  "Koleda",
+  "Asteria",
+  "Belka"
+ ]
+}
